@@ -90,22 +90,7 @@ Average Price per Unit = AVERAGE(Table1[Price per Unit])
 Operating Margin % = DIVIDE([Total Operating Profit], [Total Sales Amount])
 ```
 
-## Report contents
 
-**Main dashboard**
-- KPI cards, gauge and Sales Method slicer
-- Sales trend by region (area chart)
-- Sales by state (map)
-- Sales by product (funnel)
-- Sales and units by region (donut chart)
-
-**Exploration pages**
-- **Comparisons:** bar, 100% stacked column, line and clustered column, ribbon and waterfall charts
-- **Composition:** donut, pie, treemap and funnel
-- **Relationships:** scatter chart
-- **Geography:** map, filled map and shape map
-- **Detail:** table, conditional formatting and matrix
-- **AI visuals:** decomposition tree, key influencers and smart narrative
 
 
 
