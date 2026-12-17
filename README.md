@@ -31,6 +31,31 @@ To understand where sales come from, which products and channels perform best, a
 | Operating Profit, Operating Margin | Profitability |
 | Sales Method | In-store, Outlet or Online |
 
+## Tools and features
+
+- Power BI Desktop
+- Power Query for loading data and setting data types
+- Slicers, bookmarks, buttons and date hierarchy
+- Conditional formatting
+
+## Report contents
+
+**Main dashboard**
+- KPI cards, gauge and Sales Method slicer
+- Sales trend by region (area chart)
+- Sales by state (map)
+- Sales by product (funnel)
+- Sales and units by region (donut chart)
+
+**Exploration pages**
+- **Comparisons:** bar, 100% stacked column, line and clustered column, ribbon and waterfall charts
+- **Composition:** donut, pie, treemap and funnel
+- **Relationships:** scatter chart
+- **Geography:** map, filled map and shape map
+- **Detail:** table, conditional formatting and matrix
+- **AI visuals:** decomposition tree, key influencers and smart narrative
+
+  
 ## Key figures
 
 | Metric | Value |
@@ -82,18 +107,7 @@ Operating Margin % = DIVIDE([Total Operating Profit], [Total Sales Amount])
 - **Detail:** table, conditional formatting and matrix
 - **AI visuals:** decomposition tree, key influencers and smart narrative
 
-## Tools and features
 
-- Power BI Desktop
-- Power Query for loading data and setting data types
-- Slicers, bookmarks, buttons and date hierarchy
-- Conditional formatting
 
-## Repository structure
 
-```
-├── adidas_powerbi_project.pbix
-├── images/
-│   └── dashboard.png
-└── README.md
-```
+
