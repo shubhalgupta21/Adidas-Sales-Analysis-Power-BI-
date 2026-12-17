@@ -85,11 +85,4 @@ Operating Margin % = DIVIDE([Total Operating Profit], [Total Sales Amount])
 - Slicers, bookmarks, buttons and date hierarchy
 - Conditional formatting
 
-## Repository structure
 
-```
-├── adidas_powerbi_project.pbix
-├── images/
-│   └── dashboard.png
-└── README.md
-```
